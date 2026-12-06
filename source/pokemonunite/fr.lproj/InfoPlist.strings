@@ -1,0 +1,8 @@
+// Messages for French (français)
+// Exported from translatewiki.net
+
+NSUserTrackingUsageDescription = "Les informations recueillies, telles que les identificateurs publicitaires, sont utilisées pour analyser les tendances d'utilisation de ce service, pour en assurer le bon fonctionnement, ainsi que pour prévenir toute utilisation inappropriée.";
+NSPhotoLibraryUsageDescription = "Vous devez autoriser Pokémon UNITE à accéder aux photos, vidéos et fichiers de votre appareil afin d'utiliser la fonction « Partager » des différents menus du jeu.";
+NSMicrophoneUsageDescription = "Pour utiliser le chat vocal, veuillez autoriser l'application à accéder à votre microphone.";
+NSCameraUsageDescription = "Vous devez autoriser l'accès à l'appareil photo pour pouvoir utiliser la fonctionnalité de scan de code-barres 2D dans Pokémon UNITE.";
+NSLocalNetworkUsageDescription = "Vous pouvez vous connecter à votre réseau local pour jouer à Pokémon UNITE avec d'autres Dresseurs.";

@@ -1,0 +1,7 @@
+/* Localized versions of Info.plist keys */
+
+NSUserTrackingUsageDescription = "The information gathered, such as advertising identifiers, is used for tracking usage trends of this service and for effective operation of this service, as well as preventing any improper usage.";
+NSPhotoLibraryUsageDescription = "Permission to access to your device’s pictures, videos, and files is required to use the share function within Pokémon UNITE.";
+NSMicrophoneUsageDescription = "You must grant access to your device’s microphone in order to use voice chat.";
+NSCameraUsageDescription = "Permission to access your device’s camera is required to use the code pattern scanner within\nPokémon UNITE.";
+NSLocalNetworkUsageDescription = "You can battle with other Trainers in Pokémon UNITE by connecting to your local area network.";

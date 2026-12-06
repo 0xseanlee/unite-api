@@ -1,0 +1,9 @@
+// Messages for Italian (italiano)
+// Exported from translatewiki.net
+// Author: Beta16
+
+NSUserTrackingUsageDescription = "Le informazioni raccolte, come l'ID pubblicità, sono usate per osservare i trend di utilizzo di questo dispositivo e per il funzionamento ottimale di questo servizio, oltre che per prevenirne un utilizzo improprio.";
+NSPhotoLibraryUsageDescription = "Per poter usare le funzioni di condivisione delle varie schermate di gioco è necessario autorizzare l'accesso di Pokémon UNITE alle foto, ai video e ai file del tuo dispositivo.";
+NSMicrophoneUsageDescription = "Per utilizzare la chat vocale è necessario autorizzare l'accesso al microfono.";
+NSCameraUsageDescription = "È necessario il permesso di accedere alla fotocamera per poter usare la funzione di scansione dei codici 2D di Pokémon UNITE.";
+NSLocalNetworkUsageDescription = "Puoi collegarti alla tua rete locale per giocare a Pokémon UNITE assieme ad altri Allenatori.";

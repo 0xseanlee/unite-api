@@ -1,0 +1,7 @@
+/* Localized versions of Info.plist keys */
+
+NSUserTrackingUsageDescription = "Informasi yang diperoleh seperti izin IDFA akan digunakan untuk operasi layanan \"Pokémon UNITE\" yang lebih baik, penyelidikan status penggunaan, dan pencegahan aktivitas ilegal.";
+NSPhotoLibraryUsageDescription = "Memerlukan izin akses gambar, video, dan file perangkat untuk menggunakan fitur 'Bagikan' dalam Pokémon UNITE.";
+NSMicrophoneUsageDescription = "Berikan akses ke mikrofon perangkatmu untuk menggunakan obrolan suara.";
+NSCameraUsageDescription = "Izin akses kamera diperlukan untuk dapat mengunakan fitur pindai kode 2D Pokémon UNITE.";
+NSLocalNetworkUsageDescription = "Kamu sekarang bisa bertarung dengan Pelatih lain menggunakan jaringan lokal di Pokémon UNITE.";

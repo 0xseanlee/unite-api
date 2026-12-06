@@ -1,0 +1,9 @@
+// Messages for Traditional Chinese (中文（繁體）‎)
+// Exported from translatewiki.net
+// Author: Liuxinyu970226
+
+NSUserTrackingUsageDescription = "取得的廣告識別碼等資訊，將使用於本服務的使用動向調查、本服務的有效運營與防止詐欺行為。";
+NSPhotoLibraryUsageDescription = "《Pokémon UNITE》取用裝置內的照片、影片和文件，目的是分享遊戲內的各種畫面。";
+NSMicrophoneUsageDescription = "您必須允許麥克風的取用權，才能使用語音聊天。";
+NSCameraUsageDescription = "《Pokémon UNITE》取用裝置內的相機功能，目的是讀取遊戲內的二維條碼。";
+NSLocalNetworkUsageDescription = "在《Pokémon UNITE》中，可透過區域網路和其他訓練家對戰。";

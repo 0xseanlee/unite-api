@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>262495489900-ue7uj1vn2ihrmgecpbepm85t50se9cqc.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.262495489900-ue7uj1vn2ihrmgecpbepm85t50se9cqc</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>262495489900-2o0eqr53q0t7rrg777vvcrplplns9l7s.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDjo--7yy2Ef9i42Acz-o7S1_aPo3vq8kw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>262495489900</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>jp.pokemon.pokemonunite</string>
+	<key>PROJECT_ID</key>
+	<string>tpc-pokemonunite</string>
+	<key>STORAGE_BUCKET</key>
+	<string>tpc-pokemonunite.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:262495489900:ios:e01d4fb428a6f2cd6c2d49</string>
+	<key>DATABASE_URL</key>
+	<string>https://tpc-pokemonunite.firebaseio.com</string>
+</dict>
+</plist>

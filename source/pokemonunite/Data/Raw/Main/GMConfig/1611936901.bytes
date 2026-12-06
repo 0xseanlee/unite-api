@@ -1,0 +1,477 @@
+[
+    {
+        "name": "tpc大区",
+        "type": "zone",
+        "children": [
+            {
+                "name": "tpc_oversea_optest1",
+                "type": "server",
+                "addr": "dirsvr.pokemon-unitepgame.com:10001"
+            },
+            {
+                "name": "tpc_oversea_optest3",
+                "type": "server",
+                "addr": "optest3.game.pokemon-unitepgame.com:6619"
+            },
+            {
+                "name": "TPC_A_M1",
+                "type": "server",
+                "addr": "180.163.210.108:20000"
+            },
+            {
+                "name": "TPC_A_M2",
+                "type": "server",
+                "addr": "101.226.153.55:20000"
+            },
+            {
+                "name": "TPC_A_M3",
+                "type": "server",
+                "addr": "180.163.210.141:20000"
+            },
+            {
+                "name": "TPC_B_M1",
+                "type": "server",
+                "addr": "180.163.210.108:20030"
+            },
+            {
+                "name": "TPC_B_M2",
+                "type": "server",
+                "addr": "180.163.210.141:20030"
+            },
+            {
+                "name": "TPC_B_M3",
+                "type": "server",
+                "addr": "101.226.153.55:20030"
+            }
+        ]
+    },
+    {
+        "name": "NISHIKI测试大区",
+        "type": "zone",
+        "children": [
+            {
+                "name": "tx_cn_trunk_test_global",
+                "type": "server",
+                "addr": "101.226.153.55:21090"
+            },
+            {
+                "name": "tx_cn_m_trunk_test_global",
+                "type": "server",
+                "addr": "180.163.210.141:21030"
+            },
+            {
+                "name": "tx_cn_m_trunk_test_global2",
+                "type": "server",
+                "addr": "180.163.210.108:21100"
+            },
+            {
+                "name": "tx_cn_m_trunk_test_global3",
+                "type": "server",
+                "addr": "180.163.210.108:21050"
+            },
+            {
+                "name": "tx_cn_self_dev",
+                "type": "server",
+                "addr": "101.226.153.55:21150"
+            },
+            {
+                "name": "tx_cn_dailybuild",
+                "type": "server",
+                "addr": "101.226.153.55:21160"
+            },
+            {
+                "name": "tx_cn_sys_test_global",
+                "type": "server",
+                "addr": "180.163.210.141:21020"
+            },
+            {
+                "name": "tx_cn_pub_test_global",
+                "type": "server",
+                "addr": "101.226.153.55:21110"
+            },
+            {
+                "name": "版本适配测试专用",
+                "type": "server",
+                "addr": "180.163.210.141:21050"
+            },
+            {
+                "name": "电子服适配测试",
+                "type": "server",
+                "addr": "180.163.210.141:20020"
+            },
+            {
+                "name": "idc-merge-mcomponent1",
+                "type": "server",
+                "addr": "180.163.210.141:21100"
+            },
+            {
+                "name": "tx_cn_b19sys_test_global",
+                "type": "server",
+                "addr": "180.163.210.141:21020"
+            },
+            {
+                "name": "tx_cn_b19sys_m_test_global",
+                "type": "server",
+                "addr": "180.163.210.141:21010"
+            },
+            {
+                "name": "英雄开发服",
+                "type": "server",
+                "addr": "180.163.210.141:21060"
+            },
+            {
+                "name": "tx_tpc_英雄监修",
+                "type": "server",
+                "addr": "180.163.210.108:21010"
+            },
+            {
+                "name": "tx_cn_B18关卡分支",
+                "type": "server",
+                "addr": "180.163.210.108:21060"
+            },
+            {
+                "name": "赛事本地服",
+                "type": "server",
+                "addr": "180.163.210.108:21130"
+            },
+            {
+                "name": "optest9",
+                "type": "server",
+                "addr": "optest9.game.pokemon-unitepgame.com:10001"
+            },
+            {
+                "name": "边界测试",
+                "type": "server",
+                "addr": "101.226.153.55:21000"
+            },
+            {
+                "name": "本地服",
+                "type": "server",
+                "addr": "172.24.208.2:6619"
+            },
+            {
+                "name": "压测服",
+                "type": "server",
+                "addr": "101.226.153.89:20001"
+            },
+            {
+                "name": "temp10",
+                "type": "server",
+                "addr": "180.163.210.108:21020"
+            },
+            {
+                "name": "optest91",
+                "type": "server",
+                "addr": "optest9.game.pokemon-unitepgame.com:10001"
+            },
+            {
+                "name": "v_yibjiang",
+                "type": "server",
+                "addr": "10.30.135.10:8086"
+            },
+            {
+                "name": "tencent_go",
+                "type": "server",
+                "addr": "10.18.70.74:8086"
+            },
+            {
+                "name": "Tencent_GO",
+                "type": "server",
+                "addr": "10.30.136.32:8086"
+            },
+            {
+                "name": "v_hqqhguo",
+                "type": "server",
+                "addr": "10.36.63.88:8086"
+            },
+            {
+                "name": "new server",
+                "type": "server",
+                "addr": ""
+            },
+            {
+                "name": "OP3",
+                "type": "server",
+                "addr": "optest3.game.pokemon-unitepgame.com:6619"
+            },
+            {
+                "name": "qihaowei",
+                "type": "server",
+                "addr": "10.75.57.35:8086"
+            }
+        ]
+    },
+    {
+        "name": "NISHIKI热更测试大区",
+        "type": "zone",
+        "children": [
+            {
+                "name": "tx_cn_b20rel_test",
+                "type": "server",
+                "addr": "180.163.210.108:21000"
+            },
+            {
+                "name": "tx_cn_b20rel_m_test",
+                "type": "server",
+                "addr": "180.163.210.141:21090"
+            },
+            {
+                "name": "tx_cn_b20rel_m_test2",
+                "type": "server",
+                "addr": "180.163.210.108:20040"
+            },
+            {
+                "name": "tx_cn_b20rel_m_test3",
+                "type": "server",
+                "addr": "101.226.153.55:21210"
+            },
+            {
+                "name": "tx_cn_b20rel_m_test4",
+                "type": "server",
+                "addr": "180.163.210.108:21120"
+            },
+            {
+                "name": "B20运营版本体验",
+                "type": "server",
+                "addr": "180.163.210.108:20010"
+            },
+            {
+                "name": "B20美术版本体验",
+                "type": "server",
+                "addr": "101.226.153.55:21140"
+            },
+            {
+                "name": "B20开发版本体验",
+                "type": "server",
+                "addr": "180.163.210.141:21080"
+            },
+            {
+                "name": "B20策划版本体验",
+                "type": "server",
+                "addr": "180.163.210.141:21040"
+            },
+            {
+                "name": "tx_cn_b21rel_test",
+                "type": "server",
+                "addr": "101.226.153.55:21180"
+            },
+            {
+                "name": "tx_cn_b21rel_m_test",
+                "type": "server",
+                "addr": "180.163.210.141:21070"
+            },
+            {
+                "name": "tx_cn_b21rel_m_test2",
+                "type": "server",
+                "addr": "180.163.210.108:21040"
+            },
+            {
+                "name": "tx_cn_b21rel_m_test3",
+                "type": "server",
+                "addr": "180.163.210.141:21190"
+            },
+            {
+                "name": "tx_cn_b21rel_m_test4",
+                "type": "server",
+                "addr": "180.163.210.141:21180"
+            }
+        ]
+    },
+    {
+        "name": "NISHIKI私服",
+        "type": "zone",
+        "children": [
+            {
+                "name": "tx_cn_zhiyicai",
+                "type": "server",
+                "addr": "180.163.210.141:21160"
+            },
+            {
+                "name": "tx_cn_zhiyicai_rel",
+                "type": "server",
+                "addr": "180.163.210.141:21130"
+            },
+            {
+                "name": "stonexing_ol",
+                "type": "server",
+                "addr": "9.134.240.82:6619"
+            },
+            {
+                "name": "chunzengongsys",
+                "type": "server",
+                "addr": "9.135.5.207:6616"
+            },
+            {
+                "name": "chunzengongtrunk1",
+                "type": "server",
+                "addr": "9.135.5.207:6618"
+            },
+            {
+                "name": "rayazhou",
+                "type": "server",
+                "addr": "10.30.136.62:8086"
+            },
+            {
+                "name": "rayazhous",
+                "type": "server",
+                "addr": "10.30.136.86:8086"
+            },
+            {
+                "name": "keiryang",
+                "type": "server",
+                "addr": "10.30.136.65:8086"
+            },
+            {
+                "name": "ucyuwang",
+                "type": "server",
+                "addr": "10.30.135.58:8086"
+            },
+            {
+                "name": "amberyzpeng",
+                "type": "server",
+                "addr": "10.46.44.57:8086"
+            },
+            {
+                "name": "v_jiubpeng",
+                "type": "server",
+                "addr": "10.18.122.115:8086"
+            },
+            {
+                "name": "haopengli",
+                "type": "server",
+                "addr": "10.30.136.57:8086"
+            },
+            {
+                "name": "v_xululxu",
+                "type": "server",
+                "addr": "10.18.120.80:8086"
+            },
+            {
+                "name": "v_lyxgliu",
+                "type": "server",
+                "addr": "10.18.122.113:8086"
+            },
+            {
+                "name": "v_wxggwang",
+                "type": "server",
+                "addr": "10.18.122.121:8086"
+            },
+            {
+                "name": "v_cplgchen",
+                "type": "server",
+                "addr": "10.18.120.109:8086"
+            },
+            {
+                "name": "v_yccytan",
+                "type": "server",
+                "addr": "10.30.136.55:8086"
+            },
+            {
+                "name": "biglulu",
+                "type": "server",
+                "addr": "180.163.210.141:21170"
+            },
+            {
+                "name": "saideliu",
+                "type": "server",
+                "addr": "10.30.135.59:8086"
+            },
+            {
+                "name": "stonexing",
+                "type": "server",
+                "addr": "10.30.135.54:8086"
+            },
+            {
+                "name": "liumingxia_user01",
+                "type": "server",
+                "addr": "9.134.7.137:6618"
+            },
+            {
+                "name": "运营主干测试",
+                "type": "server",
+                "addr": "180.163.210.108:21110"
+            },
+            {
+                "name": "chunzengongtrunk",
+                "type": "server",
+                "addr": "9.135.5.207:6618"
+            },
+            {
+                "name": "multideploy_test",
+                "type": "server",
+                "addr": "101.226.153.55:21100"
+            },
+            {
+                "name": "huaren",
+                "type": "server",
+                "addr": "9.134.243.5:6618"
+            }
+        ]
+    },
+    {
+        "name": "策划&运营&美术&开发专用服务器",
+        "type": "zone",
+        "children": [
+            {
+                "name": "主干测试服-策划",
+                "type": "server",
+                "addr": "101.226.153.55:20011"
+            },
+            {
+                "name": "主干测试服-开发",
+                "type": "server",
+                "addr": "180.163.210.141:20010"
+            },
+            {
+                "name": "主干测试服-运营1",
+                "type": "server",
+                "addr": "180.163.210.141:21160"
+            },
+            {
+                "name": "主干测试服-运营2",
+                "type": "server",
+                "addr": "180.163.210.108:21110"
+            },
+            {
+                "name": "主干测试服-运营3",
+                "type": "server",
+                "addr": "101.226.153.55:21280"
+            },
+            {
+                "name": "主干测试服-策划",
+                "type": "server",
+                "addr": "101.226.153.55:20010"
+            },
+            {
+                "name": "主干测试服-开发",
+                "type": "server",
+                "addr": "180.163.210.141:20010"
+            },
+            {
+                "name": "热更体验-策划",
+                "type": "server",
+                "addr": "180.163.210.141:21040"
+            },
+            {
+                "name": "热更体验-开发",
+                "type": "server",
+                "addr": "180.163.210.141:21080"
+            },
+            {
+                "name": "热更体验-美术",
+                "type": "server",
+                "addr": "101.226.153.55:21140"
+            },
+            {
+                "name": "热更体验-运营1",
+                "type": "server",
+                "addr": "180.163.210.108:20010"
+            },
+            {
+                "name": "热更体验-运营2",
+                "type": "server",
+                "addr": "180.163.210.141:21130"
+            }
+        ]
+    }
+]

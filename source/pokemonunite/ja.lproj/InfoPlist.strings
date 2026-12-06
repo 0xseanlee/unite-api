@@ -1,0 +1,9 @@
+// Messages for Japanese (日本語)
+// Exported from translatewiki.net
+// Author: Shirayuki
+
+NSUserTrackingUsageDescription = "取得した広告識別子等の情報は、本サービスの利用に関する動向調査、本サービスの効果的な運営、不正行為防止のために使用されます。";
+NSPhotoLibraryUsageDescription = "デバイス内の写真、ビデオ、ファイルへのアクセス権限は、";
+NSMicrophoneUsageDescription = "ボイスチャットを利用するには、マイクへのアクセスを許可する必要があります。";
+NSCameraUsageDescription = "カメラへのアクセス権限は、\n『Pokémon UNITE』の二次元コードスキャン機能を\n使用するために必要です。";
+NSLocalNetworkUsageDescription = "『Pokémon UNITE』で、ローカルネットワークで他のトレーナーとバトルできるようになります。";

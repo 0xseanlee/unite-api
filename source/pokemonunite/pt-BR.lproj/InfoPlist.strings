@@ -1,0 +1,7 @@
+/* Localized versions of Info.plist keys */
+
+NSUserTrackingUsageDescription = "A informação obtida através da permissão dada ao IDFA (identificador de publicidade) e outras fontes é utilizada para aprimorar o gerenciamento de serviço do Pokémon UNITE, para fazer pesquisa de uso e para impedir atividades ilegais.";
+NSPhotoLibraryUsageDescription = "A permissão para acessar as fotos, vídeos e arquivos do seu dispositivo é necessária para usar a função de compartilhamento em Pokémon UNITE.";
+NSMicrophoneUsageDescription = "Você precisa conceder acesso ao microfone do seu dispositivo para usar o bate-papo por voz.";
+NSCameraUsageDescription = "Para usar a função de escâner de código no Pokémon UNITE, você deve permitir o acesso à câmera do seu dispositivo.";
+NSLocalNetworkUsageDescription = "Você pode batalhar contra outros Treinadores em Pokémon UNITE ao conectar-se na sua rede local.";

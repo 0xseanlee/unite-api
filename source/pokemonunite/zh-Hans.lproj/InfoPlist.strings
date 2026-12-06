@@ -1,0 +1,10 @@
+// Messages for Simplified Chinese (中文（简体）‎)
+// Exported from translatewiki.net
+// Author: Qiyue2001
+
+
+NSUserTrackingUsageDescription = "取得的广告标识符等信息将会用于本服务的利用相关动向调查、本服务的更有效运营、防止违法行为。";
+NSPhotoLibraryUsageDescription = "《宝可梦大集结》访问您的设备内的照片、视频、文件的权限，目的是用于分享游戏内的各种画面。";
+NSMicrophoneUsageDescription = "需要访问麦克风权限，才能使用语音聊天功能。";
+NSCameraUsageDescription = "《宝可梦大集结》访问相机的权限，目的是用于使用二维码扫描功能。";
+NSLocalNetworkUsageDescription = "在《宝可梦大集结》中，可以通过本地网络与其他训练家进行对战。";

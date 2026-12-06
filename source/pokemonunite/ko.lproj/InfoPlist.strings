@@ -1,0 +1,9 @@
+// Messages for Korean (한국어)
+// Exported from translatewiki.net
+// Author: Priviet
+
+NSUserTrackingUsageDescription = "취득한 광고 식별자 등의 정보는 본 서비스 이용에 관한 동향 조사, 본 서비스의 효과적인 운영, 부정행위 방지를 위해 사용됩니다.";
+NSPhotoLibraryUsageDescription = "기기 내 사진, 비디오, 파일 접속 권한은 \"Pokémon UNITE\" 내에서 각 화면의 공유 기능을 사용하기 위해 필요합니다.";
+NSMicrophoneUsageDescription = "보이스 채팅을 이용하기 위해서는 마이크 접속을 허용할 필요가 있습니다.";
+NSCameraUsageDescription = "카메라 접속 권한은 \"Pokémon UNITE\" 의 패턴 코드 스캔 기능을 사용하기 위해 필요합니다.";
+NSLocalNetworkUsageDescription = "\"Pokémon UNITE\"에서 로컬 네트워크로 다른 트레이너와 배틀을 할 수 있게 됩니다.";

@@ -1,0 +1,7 @@
+/* Localized versions of Info.plist keys */
+
+NSUserTrackingUsageDescription = "Pokémon UNITE จะใช้ข้อมูลจากการอนุญาต IDFA หรืออื่น ๆ เพื่อปรับปรุงการให้บริการ สำรวจสถานะการใช้งาน และป้องกันการกระทำที่ผิดกฎหมาย";
+NSPhotoLibraryUsageDescription = "จำเป็นต้องได้รับอนุญาตให้เข้าถึงรูปภาพ, วิดีโอ และไฟล์ในอุปกรณ์ของคุณเพื่อใช้ฟังก์ชันแชร์ภายในเกมโปเกมอนยูไนต์";
+NSMicrophoneUsageDescription = "คุณต้องอนุญาตให้เข้าถึงไมโครโฟนของอุปกรณ์ก่อนจึงจะใช้แชทด้วยเสียงได้";
+NSCameraUsageDescription = "จำเป็นต้องได้รับอนุญาตให้เข้าถึงกล้องในอุปกรณ์ของคุณ\nเพื่อใช้ฟังก์ชันสแกนบาร์โค้ด 2 มิติภายในเกม Pokémon UNITE";
+NSLocalNetworkUsageDescription = "สามารถแบตเทิลกับเทรนเนอร์อื่นใน Pokémon UNITE ผ่านเครือข่ายเฉพาะที่ (LAN) ได้";

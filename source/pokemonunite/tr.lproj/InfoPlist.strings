@@ -1,0 +1,7 @@
+/* Localized versions of Info.plist keys */
+
+NSUserTrackingUsageDescription = "IDFA (Reklamverenler İçin Tanımlayıcı) izni ve diğer kaynaklar aracılığıyla elde edilen bilgiler, Pokémon UNITE'ın hizmet yönetimini geliştirmek, kullanımı araştırmak ve yasa dışı eylemleri önlemek için kullanılır.";
+NSPhotoLibraryUsageDescription = "Pokémon UNITE'ın paylaşma özelliğini kullanabilmek için cihazınızın resim, video ve dosyalarına erişim izni vermeniz gerekir.";
+NSMicrophoneUsageDescription = "Sesli sohbeti kullanabilmek için cihazınızın mikrofonuna erişim izni vermeniz gerekir.";
+NSCameraUsageDescription = "Pokémon UNITE'ta bulunan kod deseni tarayıcıyı kullanabilmek için cihazınızın kamerasına erişim izni vermeniz gerekir.";
+NSLocalNetworkUsageDescription = "Pokémon UNITE'da yerel alan ağınıza bağlanarak diğer Eğitmenlerle savaşabilirsiniz.";

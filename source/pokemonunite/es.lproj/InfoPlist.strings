@@ -1,0 +1,10 @@
+// Messages for Spanish (español)
+// Exported from translatewiki.net
+// Author: VegaDark
+
+NSUserTrackingUsageDescription = "Los datos recopilados, como el ID de publicidad, se utilizarán para hacer un seguimiento de las tendencias de uso de este servicio y garantizar su óptimo funcionamiento, así como para prevenir un uso inadecuado del mismo.";
+NSPhotoLibraryUsageDescription = "Debes permitir el acceso a las fotos, los vídeos y los archivos de tu dispositivo si deseas compartir publicaciones de Pokémon UNITE.";
+NSMicrophoneUsageDescription = "Si quieres usar el chat de voz, debes permitir el acceso al micrófono.";
+NSCameraUsageDescription = "Debes permitir el acceso a la cámara de tu dispositivo si quieres usar el escáner de códigos 2D de\nPokémon UNITE.";
+NSLocalNetworkUsageDescription = "Puedes conectarte a tu red de área local para combatir con otros Entrenadores en Pokémon UNITE.";
+

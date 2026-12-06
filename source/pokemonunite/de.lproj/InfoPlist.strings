@@ -1,0 +1,9 @@
+// Messages for German (Deutsch)
+// Exported from translatewiki.net
+// Author: Metalhead64
+
+NSUserTrackingUsageDescription = "Die gesammelten Informationen, wie\n z. B. Werbe-IDs, werden für die\n Erfassung von Nutzungstrends dieses\n Dienstes, dessen effektiven Betrieb\n sowie zur Unterbindung jeglicher\n missbräuchlicher Nutzung eingesetzt.";
+NSPhotoLibraryUsageDescription = "Um Inhalte aus Pokémon UNITE teilen zu können, musst du zunächst den Zugriff auf die Fotos, Videos und Dateien deines Geräts erlauben.";
+NSMicrophoneUsageDescription = "Um den Sprach-Chat nutzen zu können, benötigt das Spiel Zugriff auf das Mikrofon deines Geräts.";
+NSCameraUsageDescription = "Das Spiel benötigt Zugriff auf deine Kamera, um den 2D-Code von Pokémon UNITE einscannen zu können.";
+NSLocalNetworkUsageDescription = "Du kannst mit anderen Trainern in Pokémon UNITE Kämpfe austragen, indem du eine Verbindung zu deinem lokalen Netzwerk herstellst.";

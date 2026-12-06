@@ -1,0 +1,8 @@
+[Version]
+ResVer=5551602709955540324
+BattleMatchVer=8349345135170226055
+CodeSvnVer=0
+BundleVersionCode=1199538
+BundleVersionName=1.26.1.1
+MsbtVersion=91199
+FileListMD5=956f67a6fc3012a48a6ee0169dfc6f78
